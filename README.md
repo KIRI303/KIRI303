@@ -30,9 +30,9 @@ Interests: Linux, automation, systems programming, AI
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://raw.githubusercontent.com/KIRI303/KIRI303/output/profile-summary-card-output/github_dark/3-stats.svg" alt="Kiran's GitHub stats">
+  <img height="180" src="https://raw.githubusercontent.com/KIRI303/KIRI303/main/profile-summary-card-output/github_dark/3-stats.svg" alt="Kiran's GitHub stats">
   &nbsp;
-  <img height="180" src="https://raw.githubusercontent.com/KIRI303/KIRI303/output/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Most used languages">
+  <img height="180" src="https://raw.githubusercontent.com/KIRI303/KIRI303/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Most used languages">
 </p>
 
 <p align="center">
@@ -42,7 +42,7 @@ Interests: Linux, automation, systems programming, AI
 ## Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KIRI303/KIRI303/output/profile-summary-card-output/github_dark/0-profile-details.svg" alt="KIRI303's contribution activity and profile summary">
+  <img src="https://raw.githubusercontent.com/KIRI303/KIRI303/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="KIRI303's contribution activity and profile summary">
 </p>
 
 <p align="center">
