@@ -24,7 +24,7 @@ Interests: Linux, automation, systems programming, AI
 ## 🛠️ Skills
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,rust,python,mongodb,linux,git" alt="JavaScript, Rust, Python, MongoDB, Linux, and Git">
+  <img src="https://skillicons.dev/icons?i=js,rust,python,mongodb,linux,git,fastapi,postgres" alt="JavaScript, Rust, Python, MongoDB, Linux, Git, FastAPI, and PostgreSQL">
 </p>
 
 ## 📊 GitHub Stats
