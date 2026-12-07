@@ -1,0 +1,25 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: KIRI303
+          BRANCH_NAME: output
+          TIME_ZONE: Asia/Kathmandu
+          THEME: github_dark
+          AUTO_PUSH: true
