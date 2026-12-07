@@ -30,12 +30,9 @@ Interests: Linux, automation, systems programming, AI
 ## 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://github.com/KIRI303">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=KIRI303&show_icons=true&include_all_commits=true&bg_color=1F1D36&title_color=E94560&text_color=FFE3E3&icon_color=F85AFF&border_color=E94560" alt="Kiran's GitHub stats">
-  </a>
-  <a href="https://github.com/KIRI303">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KIRI303&layout=compact&langs_count=7&bg_color=1F1D36&title_color=E94560&text_color=FFE3E3&border_color=E94560" alt="Most used languages">
-  </a>
+  <img height="180" src="https://raw.githubusercontent.com/KIRI303/KIRI303/output/profile-summary-card-output/github_dark/3-stats.svg" alt="Kiran's GitHub stats">
+  &nbsp;
+  <img height="180" src="https://raw.githubusercontent.com/KIRI303/KIRI303/output/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Most used languages">
 </p>
 
 <p align="center">
@@ -45,7 +42,7 @@ Interests: Linux, automation, systems programming, AI
 ## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KIRI303&theme=react-dark" alt="KIRI303's GitHub contribution graph">
+  <img src="https://raw.githubusercontent.com/KIRI303/KIRI303/output/profile-summary-card-output/github_dark/0-profile-details.svg" alt="KIRI303's contribution activity and profile summary">
 </p>
 
 <p align="center">
